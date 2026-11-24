@@ -1,6 +1,6 @@
 # Anthropic IPO research
 
-Private archive of existing user research files. Archived on 24 November 2026.
+Public archive of existing user research files. Published with the owner’s explicit authorisation on 24 November 2026. Archived on 24 November 2026.
 
 Investment report, valuation workbook and premium newsletter, with separate report and research editions.
 
@@ -12,7 +12,7 @@ Original files were copied byte for byte, with duplicate content omitted. `ARCHI
 
 ## Access and ownership
 
-Keep this repository private. Do not publish these reports, models, source material or proprietary methods. No open-source licence is granted by this archive. Existing third-party rights remain applicable.
+The owner authorised public access to these files. Public files can be viewed, downloaded and copied. No open-source licence is granted by this archive. Existing third-party rights remain applicable.
 
 ## Files
 
