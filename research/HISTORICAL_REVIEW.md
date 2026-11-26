@@ -15,3 +15,18 @@ Explain the preliminary offering versus final terms distinction without substitu
 The repository inventory, original root README, archive manifest and accessible historical narrative were inspected in the initial review. Full original workbook formula-level verification, complete binary report and presentation inspection, and cross-document reconciliation have not been completed. The initial connector requests for binary content failed. No independent professional certification is represented. No final quality score has been assigned. Historical financial figures are preserved, not declared independently correct.
 
 The previously proposed November refresh is withdrawn from the active branch tree under the owner's instruction. All original research artifacts and the original archive manifest remain unchanged. Git history preserves the prior draft for traceability.
+
+## Read-only workbook structural inspection — 26 November 2026
+
+Original workbook bytes were retrieved via the authenticated GitHub contents interface at the audited starting commit. The ZIP central directory was parsed, stored/DEFLATE members decoded and each member CRC-32 and uncompressed length checked. Workbook relationship targets were resolved and worksheet XML inspected for formula elements, stored result values, cached error cells and literal broken-reference tokens. Namespaced worksheet tags were included. No workbook was modified or exported.
+
+| File | Git blob SHA | Worksheets | Formula cells |
+|---|---|---:|---:|
+| `reports/anthropic-ipo-dcf-model-ahmet-kayra-sener.xlsx` | `3c55b4c107f4cf37cb1ea53ee5d965ce88ef1d3c` | 8 | 541 |
+| `versions/research-edition/anthropic-ipo-valuation-model.xlsx` | `ea27552e41dd21c34e8b2d764b3984416221a9b4` | 4 | 233 |
+
+For both inspected workbooks: all ZIP member checks passed; every detected formula cell contained a nonempty stored result; no cached error-typed cells, literal `#REF!` formula tokens, external workbook-link XML parts or embedded VBA project were detected. Workbook calculation metadata requests full calculation on load. These are structural checks, not a calculation-engine run, Excel compatibility certification, source reconciliation, circularity proof or independent validation of inputs, forecasts or valuation. Counts refer to formula-bearing cells, not unique formulas. Cached values can be stale or incorrect.
+
+The presentation edition contains additional Bear schedule, Base schedule, Bull schedule and Model checks worksheets. This is a structural distinction, not an independent confirmation of their numerical correctness.
+
+Remaining: fresh recalculation in a supported spreadsheet engine; cell-level formula and scenario checks; historical primary-source validation; cross-deliverable reconciliation; complete publication and confidentiality review. Any numerical discrepancy must be recorded separately without modifying the original figures.
