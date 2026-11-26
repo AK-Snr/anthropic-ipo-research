@@ -1,0 +1,25 @@
+{
+  "ipo_vs_preliminary_mid_pct": 12.162162162162172,
+  "price_vs_ipo_pct": -0.2530120481927689,
+  "public_gross_bn": 93.541,
+  "issuer_public_gross_bn": 91.578162382,
+  "seller_public_gross_bn": 1.962837618,
+  "private_placement_gross_bn": 25.999999581,
+  "combined_gross_bn": 119.540999581,
+  "issuer_gross_before_expenses_bn": 117.578161963,
+  "illustrative_issued_economic_shares_bn": 13.366642274,
+  "illustrative_accounting_shares_bn": 12.519801314,
+  "illustrative_diluted_shares_bn": 18.284587873,
+  "illustrative_issued_equity_at_close_bn": 1106.6243138644602,
+  "illustrative_accounting_equity_at_close_bn": 1036.51435078606,
+  "illustrative_diluted_equity_at_ipo_bn": 1517.620793459,
+  "illustrative_diluted_equity_at_close_bn": 1513.7810300056701,
+  "stale_entry_ceiling_per_share": 51.95632554577951,
+  "stale_fair_value_per_share": [
+    59.06613851520196,
+    63.988316724802125
+  ],
+  "nine_month_compute_to_revenue_pct": 56.579026532699594,
+  "nine_month_gaap_op_margin_pct": -3.7903856566993563,
+  "nine_month_gaap_net_margin_pct": -312.9745502677336
+}
