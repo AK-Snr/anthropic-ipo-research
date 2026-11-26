@@ -34,3 +34,9 @@ Remaining: fresh recalculation in a supported spreadsheet engine; cell-level for
 ## Archive integrity — 26 November 2026
 
 All 10 entries in the original `ARCHIVE_MANIFEST.json` were fetched as base64 from the audited starting commit, decoded to bytes, and compared against the manifest's SHA-256 digest and size. The SHA-256 implementation passed the standard ASCII "abc" known-answer test before use. 10/10 entries matched both digest and size. This verifies byte preservation relative to the recorded manifest, not authorship, factual accuracy, or visual quality. No archived file or manifest was edited.
+
+## Workbook edition parity — 26 November 2026
+
+Both workbook editions were decoded directly from GitHub. All 340 original numeric/Boolean-or-formula cells match the corresponding presentation cells, including all 233 original formula cells, by sheet name, address, formula text and cached value. No original such cell was removed or changed. The presentation edition adds 308 formula cells across the Bear schedule, Base schedule, Bull schedule and Model checks sheets. This establishes preserved original computational cells, not the accuracy of their inputs or an independent calculation of the additional schedules. Text, formatting, comments, metadata and defined names were outside this comparison.
+
+Both archived files remain byte-for-byte unchanged.
