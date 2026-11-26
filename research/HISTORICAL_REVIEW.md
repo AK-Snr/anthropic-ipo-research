@@ -30,3 +30,7 @@ For both inspected workbooks: all ZIP member checks passed; every detected formu
 The presentation edition contains additional Bear schedule, Base schedule, Bull schedule and Model checks worksheets. This is a structural distinction, not an independent confirmation of their numerical correctness.
 
 Remaining: fresh recalculation in a supported spreadsheet engine; cell-level formula and scenario checks; historical primary-source validation; cross-deliverable reconciliation; complete publication and confidentiality review. Any numerical discrepancy must be recorded separately without modifying the original figures.
+
+## Archive integrity — 26 November 2026
+
+All 10 entries in the original `ARCHIVE_MANIFEST.json` were fetched as base64 from the audited starting commit, decoded to bytes, and compared against the manifest's SHA-256 digest and size. The SHA-256 implementation passed the standard ASCII "abc" known-answer test before use. 10/10 entries matched both digest and size. This verifies byte preservation relative to the recorded manifest, not authorship, factual accuracy, or visual quality. No archived file or manifest was edited.
