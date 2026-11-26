@@ -1,20 +1,20 @@
-# Anthropic IPO research
+# Anthropic | Historical IPO investment research
 
-Public archive of existing user research files. Published with the owner’s explicit authorisation on 24 November 2026. Archived on 24 November 2026.
+Assess the investment merits of Anthropic under the preliminary offering terms and information available at the original research date.
 
-Investment report, valuation workbook and premium newsletter, with separate report and research editions.
+## Research scope
 
-## Contents
+AI business economics, compute expenditure, financial disclosure analysis, preliminary offering mechanics, capitalisation, dilution, scenario valuation and investment risk.
 
-`reports/` contains the later located presentation edition. `versions/` preserves distinct earlier/source editions; these can differ in assumptions or conclusions. No edition is represented as independently refreshed or currently verified financial advice.
+**Information date:** 16 November 2026 (historical source edition). This is a historical research case study, not a current investment recommendation. Original reported financial figures, forecast assumptions, valuations and conclusions are preserved. Different archived editions may contain different assumptions; review each on its own terms.
 
-Original files were copied byte for byte, with duplicate content omitted. `ARCHIVE_MANIFEST.json` records SHA-256 checksums and file sizes. Local originals are preserved. Research dates and limitations remain as stated in each document.
+## Review the project
 
-## Access and ownership
+- [Historical research narrative](versions/research-edition/anthropic-ipo-investment-report.md) — original analytical framework and assumptions.
+- [Audit scope and quality review](research/HISTORICAL_REVIEW.md) — review boundaries and outstanding checks.
+- [Original archive manifest](ARCHIVE_MANIFEST.json) — recorded original file hashes and sizes.
 
-The owner authorised public access to these files. Public files can be viewed, downloaded and copied. No open-source licence is granted by this archive. Existing third-party rights remain applicable.
-
-## Files
+## Original deliverables
 
 - [reports/anthropic-ipo-dcf-model-ahmet-kayra-sener.xlsx](reports/anthropic-ipo-dcf-model-ahmet-kayra-sener.xlsx)
 - [reports/anthropic-ipo-dcf-pitchbook-reference-style.pdf](reports/anthropic-ipo-dcf-pitchbook-reference-style.pdf)
@@ -26,3 +26,7 @@ The owner authorised public access to these files. Public files can be viewed, d
 - [versions/research-edition/anthropic-ipo-premium-newsletter.pdf](versions/research-edition/anthropic-ipo-premium-newsletter.pdf)
 - [versions/research-edition/anthropic-ipo-valuation-model.pdf](versions/research-edition/anthropic-ipo-valuation-model.pdf)
 - [versions/research-edition/anthropic-ipo-valuation-model.xlsx](versions/research-edition/anthropic-ipo-valuation-model.xlsx)
+
+## Research integrity
+
+The archived files remain unchanged. Any potential factual, methodological or arithmetic discrepancy identified in an audit must be recorded with its original value, evidence, location and impact; numerical corrections require separate owner approval. This is independent research, not investment advice, a live client mandate, or institutional endorsement. No open-source licence is granted by this documentation. Third-party rights remain applicable.
