@@ -40,3 +40,16 @@ All 10 entries in the original `ARCHIVE_MANIFEST.json` were fetched as base64 fr
 Both workbook editions were decoded directly from GitHub. All 340 original numeric/Boolean-or-formula cells match the corresponding presentation cells, including all 233 original formula cells, by sheet name, address, formula text and cached value. No original such cell was removed or changed. The presentation edition adds 308 formula cells across the Bear schedule, Base schedule, Bull schedule and Model checks sheets. This establishes preserved original computational cells, not the accuracy of their inputs or an independent calculation of the additional schedules. Text, formatting, comments, metadata and defined names were outside this comparison.
 
 Both archived files remain byte-for-byte unchanged.
+
+## Independent formula evaluation — 26 November 2026
+
+Both exact GitHub workbook blobs were decoded and their worksheet cells extracted. An independent recursive arithmetic evaluator parsed the actual formula expressions, resolved absolute/relative A1 and cross-sheet references, expanded ranges, and implemented SUM, SUMPRODUCT, NPV (period-end), ROUND and arithmetic operators. It used hardcoded numeric input cells and recursively evaluated formula dependencies, not cached formula results as inputs. Unsupported expressions, non-numeric hardcodes, invalid references, non-finite values and dependency cycles were treated as errors. Results were compared against stored values with tolerance absolute 1e-8 + relative 1e-9.
+
+| Edition | Formula cells | Matched | Errors or mismatches |
+|---|---:|---:|---:|
+| Historical source edition | 233 | 233 | 0 |
+| Presentation edition | 541 | 541 | 0 |
+
+Maximum absolute difference in either workbook was 1.14e-13. No blank-cell reference or circular dependency was encountered. All three added schedule-to-DCF reconciliation cells (B27 on Bear, Base and Bull schedule) evaluate to zero. Eight Model checks formula cells were also evaluated, including the positive discount-rate/terminal-growth spreads; their values reproduce the stored results.
+
+This independently reproduces the numeric expressions in these two specific workbooks, including the 308 additional presentation formulas. It is a scoped evaluator rather than an Excel-compatible spreadsheet engine; it does not establish rendering, arbitrary edit behavior, full Excel compatibility, input/source accuracy, or economic validity of the valuation methodology. Both original workbooks remain unchanged and no subsequent market data were introduced.
