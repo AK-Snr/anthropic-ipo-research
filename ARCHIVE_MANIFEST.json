@@ -1,23 +1,23 @@
 [
   {
     "path": "reports/anthropic-ipo-dcf-model-ahmet-kayra-sener.xlsx",
-    "sha256": "40b42fae1c14288c019820f3b1c15d4318ad9ec5c427e39e8fca9f84ce0cd640",
-    "size": 28544
+    "sha256": "94041f20a79868946862d106d587f2fab2a1c7d6941e87665e2311fbc18ee17c",
+    "size": 28488
   },
   {
     "path": "reports/anthropic-ipo-dcf-pitchbook-reference-style.pdf",
-    "sha256": "d666eaa8005f7f25d4eec2197b0cc88fc2a0f92cd5b5f00102a399c17dbb7bc0",
-    "size": 789425
+    "sha256": "cdb8f4b7cf6c2d00d1d335643b871410cfa49fc3fcb9e266368a292d419d56b9",
+    "size": 770802
   },
   {
     "path": "reports/anthropic-ipo-investment-letter-reference-style.pdf",
-    "sha256": "6742d0b1c367e911ceb53e67c9cf3fedfd2de6411041c4d43ffdf3419471f843",
-    "size": 338377
+    "sha256": "18a0e608e61e4f34d837b4ed047a6861c77061ad2a01267e91a67fa0ee00878f",
+    "size": 324945
   },
   {
     "path": "reports/anthropic-ipo-research-reference-style.pdf",
-    "sha256": "b3e40e19b0676ee360e89c125c2b160fcda702a34a27fbb9ffd8fd912bdaa7e3",
-    "size": 778480
+    "sha256": "08576ca98939347f41a873b93079923602ba9d1f529e65572f5117555c18c7b7",
+    "size": 763442
   },
   {
     "path": "versions/research-edition/anthropic-ipo-investment-report.md",

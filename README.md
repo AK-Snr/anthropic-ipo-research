@@ -1,6 +1,6 @@
 # Anthropic IPO research
 
-Public archive of existing user research files. Published with the owner’s explicit authorisation on 24 November 2026. Archived on 24 November 2026.
+Research publications by Ahmet Kayra Sener. The report, DCF pitchbook, investment letter and workbook in the reports folder were reformatted on 27 November 2026.
 
 Investment report, valuation workbook and premium newsletter, with separate report and research editions.
 
@@ -8,11 +8,11 @@ Investment report, valuation workbook and premium newsletter, with separate repo
 
 `reports/` contains the later located presentation edition. `versions/` preserves distinct earlier/source editions; these can differ in assumptions or conclusions. No edition is represented as independently refreshed or currently verified financial advice.
 
-Original files were copied byte for byte, with duplicate content omitted. `ARCHIVE_MANIFEST.json` records SHA-256 checksums and file sizes. Local originals are preserved. Research dates and limitations remain as stated in each document.
+The current publications use revised typography, lighter tables and consistent chart formatting. Financial inputs and conclusions retain the 16 November 2026 research basis. `ARCHIVE_MANIFEST.json` records SHA-256 checksums and file sizes. Local originals are preserved. Research dates and limitations remain as stated in each document.
 
 ## Access and ownership
 
-The owner authorised public access to these files. Public files can be viewed, downloaded and copied. No open-source licence is granted by this archive. Existing third-party rights remain applicable.
+Access follows this repository’s GitHub visibility settings. No open-source licence is granted by this archive. Existing third-party rights remain applicable.
 
 ## Files
 
