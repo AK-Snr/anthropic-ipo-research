@@ -16,13 +16,17 @@ Access follows this repository’s GitHub visibility settings. No open-source li
 
 ## Files
 
-- [reports/anthropic-ipo-dcf-model-ahmet-kayra-sener.xlsx](reports/anthropic-ipo-dcf-model-ahmet-kayra-sener.xlsx)
-- [reports/anthropic-ipo-dcf-pitchbook-reference-style.pdf](reports/anthropic-ipo-dcf-pitchbook-reference-style.pdf)
-- [reports/anthropic-ipo-investment-letter-reference-style.pdf](reports/anthropic-ipo-investment-letter-reference-style.pdf)
-- [reports/anthropic-ipo-research-reference-style.pdf](reports/anthropic-ipo-research-reference-style.pdf)
-- [versions/research-edition/anthropic-ipo-investment-report.md](versions/research-edition/anthropic-ipo-investment-report.md)
-- [versions/research-edition/anthropic-ipo-investment-report.pdf](versions/research-edition/anthropic-ipo-investment-report.pdf)
-- [versions/research-edition/anthropic-ipo-premium-newsletter.md](versions/research-edition/anthropic-ipo-premium-newsletter.md)
-- [versions/research-edition/anthropic-ipo-premium-newsletter.pdf](versions/research-edition/anthropic-ipo-premium-newsletter.pdf)
-- [versions/research-edition/anthropic-ipo-valuation-model.pdf](versions/research-edition/anthropic-ipo-valuation-model.pdf)
-- [versions/research-edition/anthropic-ipo-valuation-model.xlsx](versions/research-edition/anthropic-ipo-valuation-model.xlsx)
+### Presentation edition
+
+- [IPO Investment Research (PDF)](reports/anthropic-ipo-research-reference-style.pdf)
+- [DCF Valuation Pitchbook (PDF)](reports/anthropic-ipo-dcf-pitchbook-reference-style.pdf)
+- [Investment Letter (PDF)](reports/anthropic-ipo-investment-letter-reference-style.pdf)
+- [DCF Financial Model (Excel)](reports/anthropic-ipo-dcf-model-ahmet-kayra-sener.xlsx)
+
+### Archived research edition
+
+- [Investment Report (PDF)](versions/research-edition/anthropic-ipo-investment-report.pdf)
+- [Premium Newsletter (PDF)](versions/research-edition/anthropic-ipo-premium-newsletter.pdf)
+- [Valuation Model (Excel)](versions/research-edition/anthropic-ipo-valuation-model.xlsx)
+
+Source files and alternative exports remain in the archive for reproducibility, but are omitted from this list.
